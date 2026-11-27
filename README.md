@@ -19,7 +19,7 @@
 </p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ayush-thakur02/ayush-thakur02/main/assets/metrics.svg" alt="20 public systems, four stack layers, three core languages, zero ML frameworks" width="100%" />
+  <img src="https://raw.githubusercontent.com/ayush-thakur02/ayush-thakur02/main/assets/metrics.svg" alt="26 public systems, six domains, four languages, two framework kits" width="100%" />
 </div>
 
 ---
@@ -28,8 +28,9 @@
 
 > Frameworks hide the mechanism. I rebuild the mechanism.
 
-Twenty public systems trace a path from a gradient tape to a bootable x86_64 kernel. Some are small by design. All of them expose the machinery instead of wrapping someone else's abstraction: **no PyTorch, no TensorFlow, no tokenizer library, no FFT library, no filesystem library**.
+Twenty-six public systems trace a path from a gradient tape to a bootable x86_64 kernel. Twenty-two are dependency-free systems and framework kits; four are applied and research repositories with their tooling made explicit. The core systems expose the machinery instead of wrapping someone else's abstraction: **no PyTorch, no TensorFlow, no tokenizer library, no FFT library, no filesystem library**. The applied/research repos use OpenCV, diffusers, NumPy, or SymPy where those are the right tools.
 
+- **Build the framework too.** `tensor-tomb` is a tensor/autograd core; `train-tempest` is the surrounding training runtime.
 - **Correctness first.** Deterministic seeds, hand-checkable updates, and known-answer tests where the domain has them.
 - **The machine is part of the model.** Paged caches, int4 kernels, batching queues, page tables, and linkers belong in the same conversation as attention.
 - **Limits are part of the design.** Every repository documents what it does not do and avoids unmeasured performance claims.
@@ -40,16 +41,24 @@ Twenty public systems trace a path from a gradient tape to a bootable x86_64 ker
 
 | SYSTEM | WHAT IT PROVES |
 |:--|:--|
+| **[tensor-tomb](https://github.com/ayush-thakur02/tensor-tomb)** <br /> `Rust` | A tensor core and reverse-mode autograd tape with matmul, bias, softmax, serialization, and hand-written adjoints. |
+| **[train-tempest](https://github.com/ayush-thakur02/train-tempest)** <br /> `Rust` | A training runtime with datasets, deterministic batching, SGD/Momentum/Adam, metrics, and atomic checkpoints. |
 | **[eigenvoid](https://github.com/ayush-thakur02/eigenvoid)** <br /> `Rust` | Reverse-mode autodiff from an explicit tape: linear, logistic, softmax models and k-means without a framework. |
 | **[transformer-tartarus](https://github.com/ayush-thakur02/transformer-tartarus)** <br /> `Rust` | A character-level transformer with causal attention, residual paths, a hand-written backward pass, and AdamW. |
 | **[cache-charon](https://github.com/ayush-thakur02/cache-charon)** <br /> `Rust` | Paged KV-cache simulation: reference-counted prefix sharing, LRU/FIFO/heavy-hitter eviction, and memory accounting. |
-| **[serving-siren](https://github.com/ayush-thakur02/serving-siren)** <br /> `Rust · HTTP · Kubernetes` | An inference server with dynamic batching, Prometheus metrics, graceful shutdown, and hardened K8s/Helm manifests. |
 | **[kernel-cthulhu](https://github.com/ayush-thakur02/kernel-cthulhu)** <br /> `C · x86_64` | A QEMU-only hobby kernel: Multiboot1, long mode, identity paging, IDT/PIC/PIT, cooperative scheduler, serial shell. |
 | **[cipher-cerberus](https://github.com/ayush-thakur02/cipher-cerberus)** <br /> `C · AES-NI` | AES-128/192/256 and AES-GCM from scratch, including GHASH, tag verification, and an optional AES-NI block path. |
 
 ---
 
 ## 03 / THE ATLAS
+
+### Framework kits
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[tensor-tomb](https://github.com/ayush-thakur02/tensor-tomb)** | Dense tensors, rank-2 matmul, stable softmax, shape contracts, serialization, reverse-mode tape and adjoints. | `Rust` |
+| **[train-tempest](https://github.com/ayush-thakur02/train-tempest)** | Validated datasets, deterministic batching, SGD/Momentum/Adam, schedules, metrics, checkpoints, generic trainer. | `Rust` |
 
 ### Learning and intelligence
 
@@ -90,6 +99,15 @@ Twenty public systems trace a path from a gradient tape to a bootable x86_64 ker
 |:--|:--|:--|
 | **[convolution-wraith](https://github.com/ayush-thakur02/convolution-wraith)** | CNN tensors, direct conv/pool/dense forward and backward, IDX tooling, training CLI. | `C` |
 | **[fourier-phantom](https://github.com/ayush-thakur02/fourier-phantom)** | Radix-2 FFT, Bluestein arbitrary sizes, convolution, deterministic signal generators. | `C` |
+
+### Applied and research
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[LCM-LoRA](https://github.com/ayush-thakur02/LCM-LoRA)** | Few-step latent-consistency image generation in a Colab notebook with matched SDXL/SD1.5/SSD-1B LoRA pairs. | `Python · Colab` |
+| **[object-tracking-opencv](https://github.com/ayush-thakur02/object-tracking-opencv)** | YOLOv4 DNN detection plus a greedy centroid tracker with CPU/CUDA paths and annotated video output. | `Python · OpenCV` |
+| **[lcp-error-bounds](https://github.com/ayush-thakur02/lcp-error-bounds)** | Certified max-norm bounds for H-matrix inverses, monotone refinement, LCP majorants, reproducible checks. | `Python · NumPy` |
+| **[prime-window-sums](https://github.com/ayush-thakur02/prime-window-sums)** | Reproducible prime-window experiments, exact record scans, SymPy audits, and versioned datasets. | `Python · SymPy` |
 
 ---
 
