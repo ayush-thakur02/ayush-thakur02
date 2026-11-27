@@ -1,99 +1,140 @@
-![github-header](https://i.ibb.co/y40MZJ3/github-header-image-3.png)
+<div align="center">
+  <a href="https://ayush-thakur02.github.io">
+    <img src="https://raw.githubusercontent.com/ayush-thakur02/ayush-thakur02/main/assets/banner.svg" alt="Ayush Thakur — AI systems and research engineering" width="100%" />
+  </a>
+</div>
 
-# 👋 Hi, I'm Ayush Thakur! Welcome to My GitHub!
+<h3 align="center">I build the stack beneath intelligence.</h3>
 
-I am a **Founder, Research Lead, and AI/ML Engineer** passionate about building impactful products and solving tough problems. My dual degrees (BCA & MCA) at Amity University reflect a commitment to deep learning—backed by 25+ research publications, 10+ copyrights, and ongoing patents. I love developing open-source projects, contributing to AI communities, and breaking boundaries in ML, LLMs, and RGMs.
+<p align="center">
+  <em>Mathematical systems, authored from first principles:</em><br />
+  autodiff → sequence models → inference runtimes → kernels → storage → silicon.
+</p>
 
----
+<p align="center">
+  <a href="https://ayush-thakur02.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-ayush--thakur02.github.io-c8ff4d?style=for-the-badge&logo=githubpages&logoColor=05070a" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ayush-thakur02"><img src="https://img.shields.io/badge/LINKEDIN-ayush--thakur02-67e8f9?style=for-the-badge&logo=linkedin&logoColor=05070a" alt="LinkedIn" /></a>
+  <a href="mailto:ayush.th2002@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ayush.th2002%40gmail.com-ff8fa3?style=for-the-badge&logo=gmail&logoColor=05070a" alt="Email" /></a>
+  <a href="https://orcid.org/0009-0001-4883-2071"><img src="https://img.shields.io/badge/ORCID-0009--0001--4883--2071-a6d3a0?style=for-the-badge&logo=orcid&logoColor=05070a" alt="ORCID" /></a>
+</p>
 
-## 🚀 About Me
-
-- **Founder & CEO:** Reconfigure — Machine Learning solutions for real-world impact.
-- **Research Lead:** LLMs & Gen AI, 20+ research papers, IEEE & Scopus author.
-- **Tech Leader:** Vice President, Artificial Intelligence Club, Amity University.
-- **Academic Trainee:** HCLTech, Data Analyst & Developer, LG Electronics, Kailash Healthcare.
-- **Community Builder:** Speaker, IEEE societies, Open-source advocate.
-
----
-
-## ✨ My Skills
-
-**Languages:**
-C, C++, Python, Java, JavaScript, MySQL, HTML/CSS, Markdown
-
-**Frameworks:**
-Flask, Bash, Powershell, Vercel, Colab, .NET
-
-**Technical:**
-Linux, Ubuntu, Windows, RedHat, Data Analysis, Deep Learning, NLP, MLOps (TensorFlow, MMDetection, MMSegmentation, Keras), API Dev, Web Dev (Angular, React, Node.js)
-
-**Soft Skills:**
-Problem Solving, Communication, Leadership, Innovation, Project Management, Community Engagement
-
-**Research:**
-25+ Publications (IEEE, Scopus, International Journals/Conferences) | 10+ Copyrights | Patents in progress
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ayush-thakur02/ayush-thakur02/main/assets/metrics.svg" alt="20 public systems, four stack layers, three core languages, zero ML frameworks" width="100%" />
+</div>
 
 ---
 
-## 📈 Stats & Achievements
+## 01 / THE THESIS
 
-- **GitHub Contributions:** 100+ this year, active on 18 repos.
-- **Open Source:** Core Dev for Reconfigure, Liquid UI, dot-corec.
-- **IEEE & Scopus:** Published and reviewed internationally.
-- **Awards:** Multiple coding and innovation competition wins.
-- **Languages:** English, Hindi (professional proficiency)
-- **Education:**
-    - BCA & MCA, Amity University, Noida
-    - Training at HCLTech, LG Electronics, Kailash Healthcare
+> Frameworks hide the mechanism. I rebuild the mechanism.
 
----
+Twenty public systems trace a path from a gradient tape to a bootable x86_64 kernel. Some are small by design. All of them expose the machinery instead of wrapping someone else's abstraction: **no PyTorch, no TensorFlow, no tokenizer library, no FFT library, no filesystem library**.
 
-## 🔥 Pinned Projects
-
-### [LCM-LoRA](https://github.com/ayush-thakur02/LCM-LoRA) — ⭐ 35 | Forks 3
-* **Tech:** Jupyter Notebook, Python, Stable Diffusion, LoRA
-* **Summary:** Run LCM LoRA models (based on stable diffusion with LoRA distillation) on Google Colab for fast, high-resolution image synthesis. Supports SDv1.5, SDXL, and SSD 1B. Try it on Colab and generate realistic images with simple prompts!  
-* **Features:** 
-  - Modular, lightweight model distillation.
-  - Free Colab support for experimentation.
-  - Community oriented—star and support for updates!
-* [Get started!](https://colab.research.google.com/github/ayush-thakur02/LCM-LoRA/blob/main/LCM_LoRA.ipynb)
----
-### [dot-corec](https://github.com/ayush-thakur02/dot-corec)
-* **Tech:** C (88%), Python (10%), Batch, Other
-* **Summary:** Python-like syntax transpiler generating optimized, modular C code. Transpile `.corc` files, see working samples, and leverage modular code generation with memory management and CLI utilities.
-* **Features:**
-  - Fast transpilation pipeline (Lexer → Parser → CodeGen → Output).
-  - MIT licensed and inviting contributions.
-  - Demo suite for Fibonacci, calculator, control flow, GCD, and more.
----
-### [liquid-ui](https://github.com/ayush-thakur02/liquid-ui)
-* **Tech:** Python (64%), HTML/CSS (36%)
-* **Summary:** Lightweight, modular Python framework for building interactive web user interfaces. Leverage plug-and-play folder structure, demo scripts, extensible HTML templating, and modern CSS assets.
-* **Features:**
-  - Python-first component system (buttons, inputs, sliders, uploads).
-  - Demo-driven rapid prototyping.
-  - State management and reusable grid layouts.
-  - Fully open-source, developer friendly!
----
-### [object-tracking-opencv](https://github.com/ayush-thakur02/object-tracking-opencv) — ⭐ 9 | Forks 1
-* **Tech:** Python, OpenCV
-* **Summary:** Complete pipeline for Object Tracking and Detection using OpenCV in Python. Plug-and-play scripts for object detection and tracking with frame analysis and ID assignment.
-* **Features:**
-  - Easy-to-follow code for real-time detection and tracking.
-  - Simple install and demo usage.
-  - Example code and guidance for beginners.
+- **Correctness first.** Deterministic seeds, hand-checkable updates, and known-answer tests where the domain has them.
+- **The machine is part of the model.** Paged caches, int4 kernels, batching queues, page tables, and linkers belong in the same conversation as attention.
+- **Limits are part of the design.** Every repository documents what it does not do and avoids unmeasured performance claims.
 
 ---
 
-## 🌐 Find Me Across the Web
+## 02 / SELECTED SYSTEMS
 
-- [LinkedIn](https://www.linkedin.com/in/ayush-thakur02)
-- [BioLink](https://bio.link/ayush_thakur02)
-- [Email](mailto:ayush.th2002@gmail.com)
-- [ORCID](https://orcid.org/0009-0001-4883-2071)
+| SYSTEM | WHAT IT PROVES |
+|:--|:--|
+| **[eigenvoid](https://github.com/ayush-thakur02/eigenvoid)** <br /> `Rust` | Reverse-mode autodiff from an explicit tape: linear, logistic, softmax models and k-means without a framework. |
+| **[transformer-tartarus](https://github.com/ayush-thakur02/transformer-tartarus)** <br /> `Rust` | A character-level transformer with causal attention, residual paths, a hand-written backward pass, and AdamW. |
+| **[cache-charon](https://github.com/ayush-thakur02/cache-charon)** <br /> `Rust` | Paged KV-cache simulation: reference-counted prefix sharing, LRU/FIFO/heavy-hitter eviction, and memory accounting. |
+| **[serving-siren](https://github.com/ayush-thakur02/serving-siren)** <br /> `Rust · HTTP · Kubernetes` | An inference server with dynamic batching, Prometheus metrics, graceful shutdown, and hardened K8s/Helm manifests. |
+| **[kernel-cthulhu](https://github.com/ayush-thakur02/kernel-cthulhu)** <br /> `C · x86_64` | A QEMU-only hobby kernel: Multiboot1, long mode, identity paging, IDT/PIC/PIT, cooperative scheduler, serial shell. |
+| **[cipher-cerberus](https://github.com/ayush-thakur02/cipher-cerberus)** <br /> `C · AES-NI` | AES-128/192/256 and AES-GCM from scratch, including GHASH, tag verification, and an optional AES-NI block path. |
 
 ---
 
-> **"The boundaries of technology exist only to be surpassed."**  
-Feel free to connect, collaborate, star your favorite projects, or just drop a “Hi!”—let’s make technology better together.
+## 03 / THE ATLAS
+
+### Learning and intelligence
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[eigenvoid](https://github.com/ayush-thakur02/eigenvoid)** | Autodiff tape, optimizers, linear/logistic/softmax regression, k-means. | `Rust` |
+| **[entropy-hydra](https://github.com/ayush-thakur02/entropy-hydra)** | CART trees, random forests, OOB error, k-fold CV, model inspection. | `C` |
+| **[markov-chimera](https://github.com/ayush-thakur02/markov-chimera)** | Discrete and diagonal-Gaussian HMMs; forward-backward, Viterbi, Baum-Welch. | `Rust` |
+| **[margin-abyss](https://github.com/ayush-thakur02/margin-abyss)** | Kernel SVM via SMO, KKT diagnostics, bounded kernel cache, one-vs-one multiclass. | `Rust` |
+| **[transformer-tartarus](https://github.com/ayush-thakur02/transformer-tartarus)** | Character transformer with causal attention, MLP, residuals, manual backward pass. | `Rust` |
+| **[byte-basilisk](https://github.com/ayush-thakur02/byte-basilisk)** | Byte-level BPE training, special tokens, lossless encode/decode, versioned vocab. | `Rust` |
+| **[stochastic-specter](https://github.com/ayush-thakur02/stochastic-specter)** | Greedy, top-k/p, min-p, typical, eta, Mirostat-style sampling; entropy/KL/chi-square. | `Rust` |
+| **[descent-daemon](https://github.com/ayush-thakur02/descent-daemon)** | SGD through Lion/Adafactor, schedules, convergence tasks, checkpointed optimizer state. | `Rust` |
+| **[monte-carlo-morrigan](https://github.com/ayush-thakur02/monte-carlo-morrigan)** | Metropolis-Hastings and fixed-depth HMC; split R-hat and autocorrelation ESS. | `Rust` |
+
+### Inference and serving
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[cache-charon](https://github.com/ayush-thakur02/cache-charon)** | Paged KV-cache allocator, prefix sharing, reference counts, eviction-policy lab. | `Rust` |
+| **[speculative-sphinx](https://github.com/ayush-thakur02/speculative-sphinx)** | Exact single-token and linear-chain speculative verification, residual resampling, tree masks. | `Rust` |
+| **[quantization-quasar](https://github.com/ayush-thakur02/quantization-quasar)** | int8/int4 quantization, absmax/percentile/MSE calibration, packing, SQNR/cosine. | `C` |
+| **[serving-siren](https://github.com/ayush-thakur02/serving-siren)** | HTTP/JSON server, dynamic batcher, metrics, Docker/Compose/K8s/Helm. | `Rust` |
+
+### Systems and metal
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[kernel-cthulhu](https://github.com/ayush-thakur02/kernel-cthulhu)** | Boot protocol, long mode, page tables, interrupts, physical memory, heap, scheduler, shell. | `C · asm` |
+| **[elf-labyrinth](https://github.com/ayush-thakur02/elf-labyrinth)** | ELF64 object parsing, section merging, symbol resolution, relocations, executable writing. | `C` |
+| **[leviathan-log](https://github.com/ayush-thakur02/leviathan-log)** | Log-structured filesystem with CRC records, alternating areas, compaction, crash-tail fsck. | `C` |
+| **[shard-shoggoth](https://github.com/ayush-thakur02/shard-shoggoth)** | Sharded checkpoints, CRC32C, mmap reads, generation-scoped shards, atomic index rename. | `Rust` |
+| **[cipher-cerberus](https://github.com/ayush-thakur02/cipher-cerberus)** | AES block cipher, GCM/GHASH, constant-time tag compare, AES-NI encryption path. | `C · asm` |
+
+### Kernels and signals
+
+| SYSTEM | PROOF | STACK |
+|:--|:--|:--|
+| **[convolution-wraith](https://github.com/ayush-thakur02/convolution-wraith)** | CNN tensors, direct conv/pool/dense forward and backward, IDX tooling, training CLI. | `C` |
+| **[fourier-phantom](https://github.com/ayush-thakur02/fourier-phantom)** | Radix-2 FFT, Bluestein arbitrary sizes, convolution, deterministic signal generators. | `C` |
+
+---
+
+## 04 / HOW I BUILD
+
+```text
+mathematics  →  models  →  inference  →  kernels  →  storage  →  silicon
+   eigenvoid     markov-chimera   cache-charon   convolution-wraith   leviathan-log   kernel-cthulhu
+```
+
+1. **Derive it.** If the update rule, recursion, or on-disk layout cannot be explained, it is not done.
+2. **Make it deterministic.** Seeded experiments, stable tie-breaks, reproducible traces.
+3. **Attack the edges.** Malformed CSV, torn logs, zero-probability sequences, relocation overflow, bad keys, OOM paths.
+4. **Ship the evidence.** Tests, benchmarks, design notes, and explicit limitations live beside the code.
+
+---
+
+## 05 / RESEARCH AND BACKGROUND
+
+| ROLE | CONTEXT |
+|:--|:--|
+| **Founder & CEO** | Reconfigure — machine learning solutions for real-world problems. |
+| **Research** | 25+ publications across IEEE, Scopus, and international venues; 10+ copyrights; patents in progress. |
+| **Community** | Vice President, Artificial Intelligence Club, Amity University; IEEE speaker and open-source advocate. |
+| **Education** | BCA & MCA, Amity University, Noida; industry training with HCLTech, LG Electronics, and Kailash Healthcare. |
+
+<p align="center">
+  <a href="https://ayush-thakur02.github.io/assets/Ayush%20Resume.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-05070a?style=for-the-badge&logo=adobeacrobatreader&logoColor=c8ff4d" alt="Resume" /></a>
+  <a href="https://bio.link/ayush_thakur02"><img src="https://img.shields.io/badge/BIO.LINK-ayush__thakur02-05070a?style=for-the-badge&logo=linktree&logoColor=67e8f9" alt="Bio link" /></a>
+</p>
+
+---
+
+## 06 / SIGNAL
+
+<p align="center">
+  <strong>Open to hard problems at the intersection of machine learning, inference systems, and low-level engineering.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ayush-thakur02">GitHub</a> ·
+  <a href="https://ayush-thakur02.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/ayush-thakur02">LinkedIn</a> ·
+  <a href="mailto:ayush.th2002@gmail.com">Email</a> ·
+  <a href="https://orcid.org/0009-0001-4883-2071">ORCID</a>
+</p>
+
+<p align="center"><em>"The boundaries of technology exist only to be surpassed."</em></p>
