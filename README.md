@@ -135,7 +135,7 @@ mathematics  →  framework kits  →  models  →  inference  →  kernels  →
 | **Education** | BCA & MCA, Amity University, Noida; industry training with HCLTech, LG Electronics, and Kailash Healthcare. |
 
 <p align="center">
-  <a href="https://ayush-thakur02.github.io/assets/Ayush%20Resume.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-05070a?style=for-the-badge&logo=adobeacrobatreader&logoColor=c8ff4d" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/ayush-thakur02"><img src="https://img.shields.io/badge/LINKEDIN-ayush--thakur02-67e8f9?style=for-the-badge&logo=linkedin&logoColor=05070a" alt="LinkedIn" /></a>
   <a href="https://bio.link/ayush_thakur02"><img src="https://img.shields.io/badge/BIO.LINK-ayush__thakur02-05070a?style=for-the-badge&logo=linktree&logoColor=67e8f9" alt="Bio link" /></a>
 </p>
 
