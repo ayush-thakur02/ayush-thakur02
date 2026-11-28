@@ -28,7 +28,7 @@
 
 > Frameworks hide the mechanism. I rebuild the mechanism.
 
-Twenty-six public systems trace a path from a gradient tape to a bootable x86_64 kernel. Twenty-two are dependency-free systems and framework kits; four are applied and research repositories with their tooling made explicit. The core systems expose the machinery instead of wrapping someone else's abstraction: **no PyTorch, no TensorFlow, no tokenizer library, no FFT library, no filesystem library**. The applied/research repos use OpenCV, diffusers, NumPy, or SymPy where those are the right tools.
+Twenty-six public systems trace a path from a gradient tape to a bootable x86_64 kernel. Twenty-two are from-scratch systems and framework kits; four are applied and research repositories with their tooling made explicit. The core systems expose the machinery instead of wrapping someone else's abstraction: **no PyTorch, no TensorFlow, no tokenizer library, no FFT library, no filesystem library**. The applied/research repos use OpenCV, diffusers, NumPy, or SymPy where those are the right tools.
 
 - **Build the framework too.** `tensor-tomb` is a tensor/autograd core; `train-tempest` is the surrounding training runtime.
 - **Correctness first.** Deterministic seeds, hand-checkable updates, and known-answer tests where the domain has them.
@@ -114,8 +114,8 @@ Twenty-six public systems trace a path from a gradient tape to a bootable x86_64
 ## 04 / HOW I BUILD
 
 ```text
-mathematics  →  models  →  inference  →  kernels  →  storage  →  silicon
-   eigenvoid     markov-chimera   cache-charon   convolution-wraith   leviathan-log   kernel-cthulhu
+mathematics  →  framework kits  →  models  →  inference  →  kernels  →  storage  →  silicon
+   eigenvoid      tensor-tomb       markov-chimera   cache-charon   convolution-wraith   leviathan-log   kernel-cthulhu
 ```
 
 1. **Derive it.** If the update rule, recursion, or on-disk layout cannot be explained, it is not done.
